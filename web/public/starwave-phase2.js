@@ -72,7 +72,7 @@
 
   /* ---------- 设置/关于页 ---------- */
   var SPOTIFY_CLIENT_ID = '35e5a591884f42d398ab298ab79f16cb'; /* 公开 ID，非密钥 */
-  var SPOTIFY_REDIRECT_URI = 'https://wengzikang.github.io/mineradio-next/';
+  var SPOTIFY_REDIRECT_URI = 'https://elioweng.github.io/mineradio-next/';
   var SPOTIFY_SCOPES = 'streaming user-read-email user-read-private user-modify-playback-state';
   var SOURCE_URL = 'https://github.com/Wengzikang/mineradio-next';
 
